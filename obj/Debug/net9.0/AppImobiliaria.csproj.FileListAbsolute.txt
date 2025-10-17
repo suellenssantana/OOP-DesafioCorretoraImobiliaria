@@ -1,0 +1,14 @@
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/AppImobiliaria.GeneratedMSBuildEditorConfig.editorconfig
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/AppImobiliaria.AssemblyInfoInputs.cache
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/AppImobiliaria.AssemblyInfo.cs
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/AppImobiliaria.csproj.CoreCompileInputs.cache
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/bin/Debug/net9.0/AppImobiliaria
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/bin/Debug/net9.0/AppImobiliaria.deps.json
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/bin/Debug/net9.0/AppImobiliaria.runtimeconfig.json
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/bin/Debug/net9.0/AppImobiliaria.dll
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/bin/Debug/net9.0/AppImobiliaria.pdb
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/AppImobiliaria.dll
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/refint/AppImobiliaria.dll
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/AppImobiliaria.pdb
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/AppImobiliaria.genruntimeconfig.cache
+/Users/suellensantana/Downloads/GFT_desafiosStarterProgram/GFT_POO/AppImobiliaria/obj/Debug/net9.0/ref/AppImobiliaria.dll
